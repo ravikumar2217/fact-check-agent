@@ -1,0 +1,9 @@
+streamlit
+groq
+PyMuPDF
+requests
+beautifulsoup4
+duckduckgo-search
+python-dotenv
+pandas
+lxml
